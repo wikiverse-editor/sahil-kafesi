@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menü - Kumsal Meltemi Kafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/menu.js"></script>
+</head>
+<body>
+  <header class="ust-cubuk">
+    <div class="kapsayici ust-icerik">
+      <a class="marka-adi" href="index.html">Kumsal Meltemi Kafe</a>
+      <button class="menu-ac-buton" type="button" id="sayfalarButon" aria-expanded="false" aria-controls="anaNavigasyon">Sayfalar</button>
+      <nav class="ana-nav" id="anaNavigasyon" aria-label="Ana gezinme">
+        <a class="nav-baglanti" href="index.html">Ana Sayfa</a>
+        <a class="nav-baglanti aktif" href="menu.html" id="menuNavBaglanti">Menü (0)</a>
+        <a class="nav-baglanti" href="hakkimizda.html">Hakkımızda</a>
+        <a class="nav-baglanti" href="iletisim.html">İletişim</a>
+      </nav>
+      <button class="tema-buton" type="button" id="temaButon">Koyu tema</button>
+    </div>
+  </header>
+
+  <main class="bolum kapsayici">
+    <h1>Menü ve Sepet</h1>
+
+    <section class="filtre-panel" aria-label="Menü filtreleme ve arama">
+      <div class="kategori-cubugu" id="kategoriButonlar" role="group" aria-label="Kategori filtreleri"></div>
+      <div class="filtre-alt-satir">
+        <button class="filtre-buton" type="button" id="vejetaryenButon" aria-pressed="false">Yalnızca vejetaryen</button>
+        <div class="arama-kutusu">
+          <label for="menuArama">Menüde ara</label>
+          <input type="search" id="menuArama" placeholder="Kahve, çikolata, limonata...">
+        </div>
+      </div>
+      <p class="ozet-satir" id="menuOzet">0 ürün gösteriliyor</p>
+    </section>
+
+    <div class="menu-duzen">
+      <section aria-label="Ürün listesi">
+        <div class="urun-izgara" id="urunIzgara"></div>
+      </section>
+
+      <aside class="sepet-paneli" aria-label="Sipariş sepeti">
+        <h2>Sepetiniz</h2>
+        <div class="sepet-icerik" id="sepetIcerik"></div>
+        <p class="uyari-metni" id="sepetUyari" role="alert"></p>
+        <div class="sepet-ozet" id="sepetOzet"></div>
+        <button class="buton buton-ikincil sepet-bosalt-buton" type="button" id="sepetiBosaltButon">Sepeti boşalt</button>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici alt-icerik">
+      <p>Adres: İskele Sahil Yolu No: 42, Alanya / Antalya</p>
+      <p>Çalışma saatleri: Her gün 08.00 - 23.00</p>
+      <p class="kimlik-satiri">BPR103 Ödev 1 | Ad Soyad | Öğrenci No</p>
+    </div>
+  </footer>
+</body>
+</html>

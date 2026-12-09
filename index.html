@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ana Sayfa - Kumsal Meltemi Kafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/anasayfa.js"></script>
+</head>
+<body>
+  <header class="ust-cubuk">
+    <div class="kapsayici ust-icerik">
+      <a class="marka-adi" href="index.html">Kumsal Meltemi Kafe</a>
+      <button class="menu-ac-buton" type="button" id="sayfalarButon" aria-expanded="false" aria-controls="anaNavigasyon">Sayfalar</button>
+      <nav class="ana-nav" id="anaNavigasyon" aria-label="Ana gezinme">
+        <a class="nav-baglanti aktif" href="index.html">Ana Sayfa</a>
+        <a class="nav-baglanti" href="menu.html" id="menuNavBaglanti">Menü (0)</a>
+        <a class="nav-baglanti" href="hakkimizda.html">Hakkımızda</a>
+        <a class="nav-baglanti" href="iletisim.html">İletişim</a>
+      </nav>
+      <button class="tema-buton" type="button" id="temaButon">Koyu tema</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="karsilama" aria-labelledby="karsilamaBaslik">
+      <div class="karsilama-kutu">
+        <span class="acik-rozet rozet-kapali" id="acikRozet" role="status">Durum kontrol ediliyor...</span>
+        <h1 id="karsilamaBaslik">Kumsal Meltemi Kafe</h1>
+        <p class="slogan">Alanya sahilinde dalga sesi, taze demlenmiş kahveler ve güneşi karşılayan lezzetler.</p>
+        <div class="karsilama-eylemler">
+          <a class="buton buton-ana" href="menu.html">Menüyü incele</a>
+          <a class="buton buton-ikincil" href="iletisim.html">Masa ayırt</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum kapsayici" aria-labelledby="nedenBizBaslik">
+      <h2 id="nedenBizBaslik">Neden biz?</h2>
+      <div class="neden-liste">
+        <article class="neden-kart">
+          <span class="neden-simge" aria-hidden="true">01</span>
+          <h3>Sahilde Huzurlu Mola</h3>
+          <p>Denize birkaç adım uzaklıkta, sabah esintisi ve gün batımı manzarasıyla dinlendirici bir ortam sunuyoruz.</p>
+        </article>
+        <article class="neden-kart">
+          <span class="neden-simge" aria-hidden="true">02</span>
+          <h3>Özenle Seçilen Çekirdekler</h3>
+          <p>Taze kavrulmuş kahve çekirdeklerini ve mevsim meyvelerini her gün özenle hazırlayarak fincanınıza taşıyoruz.</p>
+        </article>
+        <article class="neden-kart">
+          <span class="neden-simge" aria-hidden="true">03</span>
+          <h3>Her Ekranda Hızlı Sipariş</h3>
+          <p>Telefonunuzdan menüyü filtreleyebilir, sepetinizi kolayca oluşturabilir ve saniyeler içinde masa ayırtabilirsiniz.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="bolum kapsayici" aria-labelledby="gununOnerisiBaslik">
+      <h2 id="gununOnerisiBaslik">Günün önerisi</h2>
+      <div class="oneri-kapsayici">
+        <article class="oneri-kart" id="gununOnerisiKart">
+          <img class="oneri-gorsel" id="oneriGorsel" src="img/menu/limonata.jpg" alt="Günün önerisi görseli">
+          <div class="oneri-icerik">
+            <h3 id="oneriAd">Ürün yükleniyor...</h3>
+            <p id="oneriAciklama">Açıklama hazırlanıyor.</p>
+            <p class="fiyat-etiket" id="oneriFiyat">0 TL</p>
+          </div>
+        </article>
+        <button class="buton buton-ana" type="button" id="baskaOnerButon">Başka öner</button>
+      </div>
+    </section>
+
+    <section class="bolum kapsayici" aria-labelledby="oneCikanlarBaslik">
+      <h2 id="oneCikanlarBaslik">Öne çıkanlar</h2>
+      <div class="one-cikan-liste" id="oneCikanlarListe"></div>
+    </section>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici alt-icerik">
+      <p>Adres: İskele Sahil Yolu No: 42, Alanya / Antalya</p>
+      <p>Çalışma saatleri: Her gün 08.00 - 23.00</p>
+      <p class="kimlik-satiri">BPR103 Ödev 1 | Ad Soyad | Öğrenci No</p>
+    </div>
+  </footer>
+</body>
+</html>

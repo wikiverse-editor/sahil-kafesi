@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hakkımızda - Kumsal Meltemi Kafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/hakkimizda.js"></script>
+</head>
+<body>
+  <header class="ust-cubuk">
+    <div class="kapsayici ust-icerik">
+      <a class="marka-adi" href="index.html">Kumsal Meltemi Kafe</a>
+      <button class="menu-ac-buton" type="button" id="sayfalarButon" aria-expanded="false" aria-controls="anaNavigasyon">Sayfalar</button>
+      <nav class="ana-nav" id="anaNavigasyon" aria-label="Ana gezinme">
+        <a class="nav-baglanti" href="index.html">Ana Sayfa</a>
+        <a class="nav-baglanti" href="menu.html" id="menuNavBaglanti">Menü (0)</a>
+        <a class="nav-baglanti aktif" href="hakkimizda.html">Hakkımızda</a>
+        <a class="nav-baglanti" href="iletisim.html">İletişim</a>
+      </nav>
+      <button class="tema-buton" type="button" id="temaButon">Koyu tema</button>
+    </div>
+  </header>
+
+  <main class="bolum kapsayici">
+    <h1>Hakkımızda</h1>
+
+    <div class="hakkimizda-duzen">
+      <div class="hakkimizda-ana">
+        <article class="hikaye-karti" aria-labelledby="hikayemizBaslik">
+          <h2 id="hikayemizBaslik">Hikâyemiz</h2>
+          <img class="hikaye-gorsel" src="img/galeri/kafe-teras.jpg" alt="Alanya sahilinde gün ışığı alan ahşap kafe masaları">
+          <p>Kumsal Meltemi Kafe, Akdeniz'in sıcak ışığını ve <strong>doğal malzemelerle hazırlanan günlük lezzetleri</strong> bir araya getirmek amacıyla Alanya kıyısında kuruldu.</p>
+          <p>Amacımız yalnızca hızlı bir mola noktası olmak değil; <em>acele etmeden nefes alabileceğiniz</em>, dost sohbetlerinin uzadığı sıcak bir sahil durağı yaratmak.</p>
+        </article>
+
+        <section class="bolum-kutu" aria-labelledby="yolculukBaslik">
+          <h2 id="yolculukBaslik">Bir fincan kahvenin yolculuğu</h2>
+          <ol class="adim-liste">
+            <li>Yüksek rakımlı bölgelerde olgunlaşan kahve kirazları özenle hasat edilir.</li>
+            <li>Çekirdekler temizlenir, kurutulur ve tazeliğini koruyacak biçimde depolanır.</li>
+            <li>Profiline uygun kavurma derecesiyle aromaları ortaya çıkarılır.</li>
+            <li>Demleme yöntemine göre uygun kalınlıkta taze öğütülür.</li>
+            <li>Doğru su sıcaklığı ve süreyle demlenerek fincana aktarılır.</li>
+          </ol>
+        </section>
+
+        <section class="bolum-kutu" aria-labelledby="degerlerBaslik">
+          <h2 id="degerlerBaslik">Değerlerimiz</h2>
+          <ul class="deger-liste">
+            <li>Yerel üreticilerden taze ve mevsimsel malzeme temini.</li>
+            <li>Tek kullanımlık atıkları azaltan çevre dostu servis anlayışı.</li>
+            <li>Güler yüzlü, şeffaf ve misafir odaklı hizmet.</li>
+            <li>Bitkisel ve vejetaryen seçeneklerde çeşitlilik.</li>
+          </ul>
+        </section>
+      </div>
+
+      <aside class="tarih-paneli" aria-labelledby="tarihlerBaslik">
+        <h2 id="tarihlerBaslik">Önemli tarihler</h2>
+        <ul class="tarih-liste">
+          <li>
+            <strong>15 Aralık 2026:</strong> Sahil şubesinin açılış günü.
+          </li>
+          <li>
+            <strong>21 Aralık 2026:</strong> En uzun gecede özel kış kahveleri tadımı.
+          </li>
+          <li>
+            <strong>14 Şubat 2027:</strong> Akşamüstü akustik sahil dinletisi.
+          </li>
+        </ul>
+      </aside>
+    </div>
+
+    <section class="bolum" aria-labelledby="galeriBaslik">
+      <h2 id="galeriBaslik">Galeri</h2>
+      <div class="galeri-izgara">
+        <img class="galeri-gorsel" src="img/galeri/galeri-1.jpg" alt="Fincanda taze demlenmiş filtre kahve">
+        <img class="galeri-gorsel" src="img/galeri/galeri-2.jpg" alt="Sahil manzaralı ahşap oturma alanı">
+        <img class="galeri-gorsel" src="img/galeri/galeri-3.jpg" alt="Nane yapraklı soğuk narenciye içeceği">
+        <img class="galeri-gorsel" src="img/galeri/galeri-4.jpg" alt="Fırından yeni çıkmış tatlı dilimleri">
+        <img class="galeri-gorsel" src="img/galeri/galeri-5.jpg" alt="Gün batımında deniz kıyısında kahve keyfi">
+        <img class="galeri-gorsel" src="img/galeri/galeri-6.jpg" alt="Barista tezgahında espresso hazırlığı">
+      </div>
+    </section>
+
+    <section class="bolum" aria-labelledby="ekipBaslik">
+      <h2 id="ekipBaslik">Ekibimiz</h2>
+      <div class="ekip-liste">
+        <article class="ekip-kart">
+          <img class="ekip-foto" src="img/ekip/ekip-1.jpg" alt="Selin Kaya portresi">
+          <h3>Selin Kaya</h3>
+          <p>Kurucu ve Baş Barista</p>
+        </article>
+        <article class="ekip-kart">
+          <img class="ekip-foto" src="img/ekip/ekip-2.jpg" alt="Mert Demir portresi">
+          <h3>Mert Demir</h3>
+          <p>Mutfak ve Tatlı Sorumlusu</p>
+        </article>
+        <article class="ekip-kart">
+          <img class="ekip-foto" src="img/ekip/ekip-3.jpg" alt="Ece Aydın portresi">
+          <h3>Ece Aydın</h3>
+          <p>Misafir İlişkileri ve İşletme</p>
+        </article>
+      </div>
+      <p class="sosyal-satir">
+        Bizi sosyal medyada takip edin:
+        <a class="sosyal-baglanti" href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram'da Kumsal Meltemi</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici alt-icerik">
+      <p>Adres: İskele Sahil Yolu No: 42, Alanya / Antalya</p>
+      <p>Çalışma saatleri: Her gün 08.00 - 23.00</p>
+      <p class="kimlik-satiri">BPR103 Ödev 1 | Ad Soyad | Öğrenci No</p>
+    </div>
+  </footer>
+</body>
+</html>
