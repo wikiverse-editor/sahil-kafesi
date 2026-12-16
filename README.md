@@ -16,7 +16,8 @@ Yayın Adresi: https://kullaniciadi.github.io/bpr103-odev1-ogrencino/
 Kumsal Meltemi Kafe, Alanya sahilinde gün doğumu kahveleri, taze soğuk içecekleri ve ev yapımı tatlılarıyla misafirlerini ağırlayan samimi bir sahil kafesidir. Hem telefon hem masaüstü ekranlarda akıcı çalışan arayüzüyle menüyü inceleme, sepet oluşturma ve masa ayırtma imkânı sunar.
 
 ## Ekran görüntüleri
-- Geniş ekran görünümü: ![Ana sayfa masaüstü görünümü](ekran-goruntuleri/anasayfa-1280.png)
+- Geniş ekran görünümü: ![Ana sayfa masaüstü görünümü](<img width="1836" height="1037" alt="Ekran görüntüsü 2026-12-16 153104" src="https://github.com/user-attachments/assets/0a0468e7-6990-4c9c-95b1-42ecce7f6928") />
+
 - Telefon görünümü: ![Ana sayfa telefon görünümü](<img width="1080" height="2412" alt="Screenshot_2026-12-16-15-33-28-93_40deb401b9ffe8e1df2f1cc5ba480b12" src="https://github.com/user-attachments/assets/c957c9c9-d5cb-41af-b98d-6e2d2cfdf3bf") />
 
 
