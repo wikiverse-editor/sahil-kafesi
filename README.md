@@ -17,7 +17,8 @@ Kumsal Meltemi Kafe, Alanya sahilinde gün doğumu kahveleri, taze soğuk içece
 
 ## Ekran görüntüleri
 - Geniş ekran görünümü: ![Ana sayfa masaüstü görünümü](ekran-goruntuleri/anasayfa-1280.png)
-- Telefon görünümü: ![Ana sayfa telefon görünümü](ekran-goruntuleri/anasayfa-375.png)
+- Telefon görünümü: ![Ana sayfa telefon görünümü](<img width="1080" height="2412" alt="Screenshot_2026-12-16-15-33-28-93_40deb401b9ffe8e1df2f1cc5ba480b12" src="https://github.com/user-attachments/assets/c957c9c9-d5cb-41af-b98d-6e2d2cfdf3bf") />
+
 
 ## Özellikler
 - Dört sayfa arasında gezinme, aktif sayfa vurgusu ve mobil açılır menü (`Sayfalar`).
