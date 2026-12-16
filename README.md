@@ -6,7 +6,7 @@ Dönem: 2026-2027 Güz
 Ödev No: 1
 Ödev Adı: Sahil Kafesi Web Sitesi
 Öğrenci Adı Soyadı: yunus arif özeşer
-Öğrenci No: 0000000000
+Öğrenci No: 260053024
 Program: Bilgisayar Programcılığı
 GitHub Kullanıcı Adı: yunus arif
 GitHub Repo Linki: https://github.com/kullaniciadi/bpr103-odev1-ogrencino
